@@ -1,0 +1,119 @@
+/* Liora — purple / pink brand overlay */
+
+:root {
+  --liora-fuchsia: #d946ef;
+  --liora-fuchsia-soft: #e879f9;
+  --liora-pink: #f472b6;
+  --liora-violet: #8b5cf6;
+  --liora-deep: #3b0764;
+  --liora-ink: #1e293b;
+}
+
+/* Missing fuchsia utilities referenced by the app bundle */
+.bg-fuchsia-50 { background-color: #fdf4ff; }
+.bg-fuchsia-50\/60 { background-color: rgba(253, 244, 255, 0.6); }
+.bg-fuchsia-50\/70 { background-color: rgba(253, 244, 255, 0.7); }
+.bg-fuchsia-600 { background-color: #c026d3; }
+.border-fuchsia-50 { border-color: #fdf4ff; }
+.border-fuchsia-100 { border-color: #fae8ff; }
+.border-fuchsia-100\/80 { border-color: rgba(250, 232, 255, 0.8); }
+.from-fuchsia-100 {
+  --tw-gradient-from: #fae8ff var(--tw-gradient-from-position);
+  --tw-gradient-to: rgba(250, 232, 255, 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+.ring-fuchsia-50 { --tw-ring-color: #fdf4ff; }
+.ring-fuchsia-100 { --tw-ring-color: #fae8ff; }
+.ring-fuchsia-200 { --tw-ring-color: #f5d0fe; }
+.shadow-fuchsia-200\/70 {
+  --tw-shadow-color: rgba(245, 208, 254, 0.7);
+  --tw-shadow: var(--tw-shadow-colored);
+}
+.shadow-fuchsia-200\/80 {
+  --tw-shadow-color: rgba(245, 208, 254, 0.8);
+  --tw-shadow: var(--tw-shadow-colored);
+}
+.text-fuchsia-100\/90 { color: rgba(250, 232, 255, 0.9); }
+.text-fuchsia-700 { color: #a21caf; }
+
+/* Atmosphere: deeper violet / pink wash */
+body {
+  background:
+    radial-gradient(720px 460px at 12% 0, rgba(217, 70, 239, 0.48), transparent 58%),
+    radial-gradient(640px 420px at 100% 18%, rgba(244, 114, 182, 0.36), transparent 52%),
+    #3b0764 !important;
+}
+
+body:before {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(232, 121, 249, 0.3), transparent 28%),
+    radial-gradient(circle at 86% 8%, rgba(139, 92, 246, 0.28), transparent 26%),
+    radial-gradient(circle at 72% 92%, rgba(244, 114, 182, 0.24), transparent 24%) !important;
+}
+
+.app-romance-media {
+  background:
+    radial-gradient(circle at 18% 12%, #e879f9, transparent 34%),
+    radial-gradient(circle at 82% 80%, #c084fc, transparent 36%),
+    #6b21a8 !important;
+}
+
+.app-romance-veil {
+  background:
+    radial-gradient(circle at 50% 18%, rgba(250, 232, 255, 0.28), transparent 42%),
+    linear-gradient(180deg, rgba(112, 26, 117, 0.3), rgba(134, 25, 143, 0.2) 42%, rgba(59, 7, 100, 0.42)) !important;
+}
+
+.match-screen {
+  background:
+    radial-gradient(circle at 50% 18%, #fae8ff, transparent 42%),
+    radial-gradient(circle at 82% 82%, #ede9fe, transparent 36%),
+    #faf5ff !important;
+}
+
+.action-like {
+  background: linear-gradient(160deg, #f9a8d4, #d946ef 46%, #86198f) !important;
+  box-shadow: 0 16px 32px rgba(217, 70, 239, 0.45) !important;
+}
+
+.action-like:before {
+  background: radial-gradient(circle, rgba(217, 70, 239, 0.75), transparent 68%) !important;
+}
+
+.shadow-card {
+  --tw-shadow: 0 24px 60px -28px rgba(217, 70, 239, 0.45), 0 10px 24px -18px rgba(30, 41, 59, 0.25) !important;
+}
+
+::-moz-selection { background: #f5d0fe; }
+::selection { background: #f5d0fe; }
+
+:focus-visible {
+  outline-color: #d946ef !important;
+}
+
+.gate-stage {
+  background: #1e0a2e !important;
+}
+
+.gate-veil {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(192, 132, 252, 0.3), transparent 34%),
+    radial-gradient(circle at 84% 78%, rgba(217, 70, 239, 0.34), transparent 38%),
+    linear-gradient(180deg, rgba(59, 7, 100, 0.45), rgba(112, 26, 117, 0.24) 48%, rgba(30, 10, 46, 0.6)) !important;
+}
+
+.gate-orb-a {
+  background: radial-gradient(circle, rgba(217, 70, 239, 0.3), transparent 68%) !important;
+}
+
+.gate-orb-b {
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.26), transparent 70%) !important;
+}
+
+.gate-love-glow {
+  background: radial-gradient(circle, rgba(244, 114, 182, 0.55), rgba(217, 70, 239, 0.1) 58%, transparent 72%) !important;
+}
+
+.discover-stage:before {
+  background: radial-gradient(circle, rgba(217, 70, 239, 0.18), rgba(139, 92, 246, 0.1) 46%, transparent 72%) !important;
+}

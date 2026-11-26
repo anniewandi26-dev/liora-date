@@ -1,0 +1,1 @@
+(function(){var s=window.screen;var shortSide=Math.min(s.width,s.height);var ua=navigator.userAgent||"";var touch=navigator.maxTouchPoints>1;if(/iPhone|iPod/.test(ua)||(touch&&shortSide&&shortSide<=500))document.documentElement.classList.add("force-phone");})();
